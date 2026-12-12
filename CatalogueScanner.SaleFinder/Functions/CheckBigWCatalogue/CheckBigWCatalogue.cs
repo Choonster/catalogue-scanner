@@ -61,7 +61,7 @@ public class CheckBigWCatalogue(SaleFinderService saleFinderService, ILogger<Che
 
         foreach (var viewLink in viewLinks)
         {
-            var url = new Uri(CatalaogueBaseUri, viewLink.Attributes["href"].Value);
+            var url = new Uri(CatalaogueBaseUri, viewLink.Attributes["href"]!.Value);
 
             foreach (var param in url.Fragment.Split('&'))
             {

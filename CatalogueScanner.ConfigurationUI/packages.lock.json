@@ -953,14 +953,6 @@
         "resolved": "6.0.0",
         "contentHash": "Rfm2jYCaUeGysFEZjDe7j1R4x6Z6BzumS/vUT5a1AA/AWJuGX71PoGB0RmpyX3VmrGqVnAwtfMn39OHR8Y/5+g=="
       },
-      "System.Linq.Async": {
-        "type": "Transitive",
-        "resolved": "6.0.1",
-        "contentHash": "0YhHcaroWpQ9UCot3Pizah7ryAzQhNvobLMSxeDIGmnXfkQn8u5owvpOH0K6EVB+z9L7u6Cc4W17Br/+jyttEQ==",
-        "dependencies": {
-          "Microsoft.Bcl.AsyncInterfaces": "6.0.0"
-        }
-      },
       "System.Memory.Data": {
         "type": "Transitive",
         "resolved": "10.0.10",
@@ -1086,8 +1078,7 @@
           "Microsoft.Extensions.Configuration.AzureAppConfiguration": "[8.6.1, )",
           "Microsoft.Extensions.Http": "[11.0.1, )",
           "Microsoft.Extensions.Localization.Abstractions": "[11.0.1, )",
-          "SendGrid": "[9.29.3, )",
-          "System.Linq.Async": "[6.0.1, )"
+          "SendGrid": "[9.29.3, )"
         }
       },
       "cataloguescanner.localisation.orchardcore": {

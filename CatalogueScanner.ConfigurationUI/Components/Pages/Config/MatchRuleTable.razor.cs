@@ -12,9 +12,9 @@ namespace CatalogueScanner.ConfigurationUI.Components.Pages.Config;
 
 public partial class MatchRuleTable : ComponentBase
 {
-    private static readonly PropertyMatchType[] allPropertyMatchTypes = [.. Enum.GetValues(typeof(PropertyMatchType)).Cast<PropertyMatchType>()];
+    private static readonly PropertyMatchType[] allPropertyMatchTypes = [.. Enum.GetValues<PropertyMatchType>()];
     private static readonly PropertyMatchType[] stringPropertyMatchType = [.. allPropertyMatchTypes.Where(matchType => matchType.IsStringMatchType())];
-    private static readonly CatalogueItemProperty[] properties = [.. Enum.GetValues(typeof(CatalogueItemProperty)).Cast<CatalogueItemProperty>()];
+    private static readonly CatalogueItemProperty[] properties = [.. Enum.GetValues<CatalogueItemProperty>()];
 
     [Parameter]
     public ObservableCollection<BaseMatchRuleViewModel> MatchRules { get; set; } = [];

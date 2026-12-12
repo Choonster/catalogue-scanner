@@ -9,8 +9,7 @@ public static class CatalogueItemPropertyExtensions
 {
     // Maps enum values to the corresponding class properties
     private static readonly ImmutableDictionary<CatalogueItemProperty, PropertyInfo> properties =
-        Enum.GetValues(typeof(CatalogueItemProperty))
-        .Cast<CatalogueItemProperty>()
+        Enum.GetValues<CatalogueItemProperty>()
         .ToImmutableDictionary(
             property => property,
             property => typeof(CatalogueItem).GetProperty(property.ToString()) ??

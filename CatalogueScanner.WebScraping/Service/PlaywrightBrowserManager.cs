@@ -48,7 +48,7 @@ public class PlaywrightBrowserManager : IAsyncDisposable
             .WithCancellation(cancellationToken)
             .ConfigureAwait(false);
 
-        using (await browser.AcquireLockAsync(cancellationToken).ConfigureAwait(false))
+        using (await AsyncLock.AcquireLockAsync(browser, cancellationToken).ConfigureAwait(false))
         {
             return await browser.NewContextAsync(browserNewContextOptions).ConfigureAwait(false);
         }
@@ -74,7 +74,7 @@ public class PlaywrightBrowserManager : IAsyncDisposable
             return false;
         }
 
-        using (await browser.AcquireLockAsync(cancellationToken).ConfigureAwait(false))
+        using (await AsyncLock.AcquireLockAsync(browser, cancellationToken).ConfigureAwait(false))
         {
             await browser.CloseAsync().ConfigureAwait(false);
             return true;

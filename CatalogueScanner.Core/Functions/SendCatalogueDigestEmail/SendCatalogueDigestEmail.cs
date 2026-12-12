@@ -80,7 +80,7 @@ public class SendCatalogueDigestEmail
         #region Items table
         var itemsTableContainerNode = htmlDocument.GetElementbyId("items-table-container");
 
-        var table = itemsTableContainerNode.AppendChild(htmlDocument.CreateElement("table"));
+        var table = itemsTableContainerNode!.AppendChild(htmlDocument.CreateElement("table"));
 
         #region Table header
         var thead = table.AppendChild(htmlDocument.CreateElement("thead"));
