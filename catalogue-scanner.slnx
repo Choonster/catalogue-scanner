@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="CatalogueScanner.ColesOnline/CatalogueScanner.ColesOnline.csproj" />
+  <Project Path="CatalogueScanner.Configuration/CatalogueScanner.Configuration.csproj" />
+  <Project Path="CatalogueScanner.ConfigurationUI/CatalogueScanner.ConfigurationUI.csproj" />
+  <Project Path="CatalogueScanner.Core/CatalogueScanner.Core.csproj" />
+  <Project Path="CatalogueScanner.DefaultHost/CatalogueScanner.DefaultHost.csproj" />
+  <Project Path="CatalogueScanner.Localisation.OrchardCore/CatalogueScanner.Localisation.OrchardCore.csproj" />
+  <Project Path="CatalogueScanner.SaleFinder/CatalogueScanner.SaleFinder.csproj" />
+  <Project Path="CatalogueScanner.WebScraping/CatalogueScanner.WebScraping.csproj" />
+  <Project Path="CatalogueScanner.WoolworthsOnline/CatalogueScanner.WoolworthsOnline.csproj" />
+  <Project Path="_Shared/_Shared.csproj" />
+</Solution>
